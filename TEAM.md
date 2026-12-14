@@ -7,6 +7,6 @@
 
 | Họ tên | Email @vinuni.edu.vn | Mã học viên |
 |---|---|---|
-| Thành viên 1 | | |
+| Thành viên 1 | 26ai.duynq2@vinuni.edu.vn | 2A202603462 |
 | Thành viên 2 | | |
 | Thành viên 3 | | |
